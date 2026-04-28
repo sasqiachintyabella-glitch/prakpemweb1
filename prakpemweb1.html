@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prak Pemweb 1 - Sasqia Chintya Bella</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* WARNA PINK LUCU */
+:root {
+    --bg: #ffe4ec;
+    --pink: #ff8fab;
+    --pink-soft: #ffc2d1;
+    --white: #ffffff;
+    --text: #6d4c5b;
+}
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    background: var(--bg);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* CONTAINER */
+.container{
+    width:90%;
+    max-width:850px;
+    background: var(--white);
+    border-radius:25px;
+    padding:35px;
+    box-shadow: 0 8px 20px rgba(255, 143, 171, 0.3);
+    text-align:center;
+}
+
+/* FOTO */
+.profile{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    margin:auto;
+    border:5px solid var(--pink-soft);
+}
+
+/* JUDUL */
+h1{
+    margin-top:15px;
+    font-size:2rem;
+    color: var(--pink);
+}
+
+.sub{
+    margin-top:5px;
+    font-size:0.95rem;
+}
+
+/* GARIS */
+.line{
+    margin:20px 0;
+    height:2px;
+    background: var(--pink-soft);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:15px;
+}
+
+/* CARD */
+.card{
+    background: var(--pink-soft);
+    padding:15px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.card h2{
+    color: var(--pink);
+    margin-bottom:8px;
+    font-size:1rem;
+}
+
+/* SKILL */
+.skills{
+    margin-top:20px;
+}
+
+.skill-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.skill{
+    background: var(--pink);
+    color:white;
+    padding:6px 14px;
+    border-radius:15px;
+    font-size:12px;
+}
+
+/* FOOTER */
+footer{
+    margin-top:20px;
+    font-size:12px;
+    opacity:0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- FOTO -->
+    <img src="foto.jpg.jpeg" class="profile">
+
+    <h1>Halo! Saya Sasqia Chintya Bella</h1>
+    <div class="sub">MAHASISWI UNIVERSITAS ISLAM RIAU | JURUSAN: TEKNIK INFORMATIKA | KELAS 4B | NPM: 243510571</div>
+
+    <div class="line"></div>
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>✏️ Pengalaman</h2>
+            <p>Selama kuliah, saya sering mengerjakan berbagai tugas dan mini project, termasuk membuat prototype sederhana.</p>
+        </div>
+
+        <div class="card">
+            <h2>⭐ Personalitas</h2>
+            <p>Saya termasuk orang yang mudah beradaptasi, suka belajar hal baru, dan tertarik mencoba hal-hal yang berhubungan dengan teknologi.</p>
+        </div>
+
+        <div class="card">
+            <h2>🚀 Harapan</h2>
+            <p>Saya ingin terus berkembang dan mempersiapkan diri supaya lebih siap menghadapi dunia kerja nantinya.</p>
+        </div>
+
+    </div>
+
+    <div class="skills">
+        <h2>KEMAMPUAN</h2>
+        <div class="skill-box">
+            <div class="skill">Ngolah Data</div>
+            <div class="skill">Desain Tampilan</div>
+            <div class="skill">Kerja Bareng Tim</div>
+            <div class="skill">Cari Solusi</div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Sasqia Chintya Bella
+    </footer>
+
+</div>
+
+</body>
+</html>
